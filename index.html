@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="keywords" content="HTML, CSS, таблиця, прапор" />
+    <meta name="description" content="Лабораторна робота з HTML і CSS" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Юрьєв І.С. ІМ-33</title>
+    <style>
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        border: 2px solid black;
+        table-layout: fixed;
+      }
+      td {
+        border: 2px solid black;
+        height: 50px;
+        text-align: center;
+        vertical-align: middle;
+      }
+
+      tr:nth-child(1) {
+        background-color: #998f8f;
+        color: #ffffff;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      tr:nth-child(2) {
+        background-color: #f5f599;
+        color: #000000;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      tr:nth-child(1):hover {
+        background-color: #f5f599;
+        color: #000000;
+      }
+      tr:nth-child(2):hover {
+        background-color: #998f8f;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="2" rowspan="2">Юрьєв</td>
+        <td colspan="3">Ілля Сергійович</td>
+      </tr>
+      <tr>
+        <td>ІМ-33</td>
+        <td rowspan="3">ЛР-2</td>
+        <td rowspan="3">Варіант 9</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+    <div class="container">
+      <div class="method">
+        <div class="flag">
+          <div class="red-circle-position"></div>
+        </div>
+      </div>
+
+      <div class="method">
+        <div class="flag">
+          <div class="red-circle-transform"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
